@@ -51,3 +51,4 @@ Section identifiers (Arabic form; Thai-numeral recitations normalize to these):
 - มาตรา 254
 - มาตรา 256
 - มาตรา 257
+- มาตรา 124

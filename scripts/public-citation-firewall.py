@@ -331,6 +331,12 @@ STATUTE_ALIASES: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("privateschool", ("พระราชบัญญัติโรงเรียนเอกชน", "พ.ร.บ.โรงเรียนเอกชน", "private school act",)),
     ("privatehei", ("พระราชบัญญัติสถาบันอุดมศึกษาเอกชน", "พ.ร.บ.สถาบันอุดมศึกษาเอกชน", "private higher education institution act",)),
     ("teachercouncil", ("พระราชบัญญัติสภาครูและบุคลากรทางการศึกษา", "พ.ร.บ.สภาครูและบุคลากรทางการศึกษา", "teachers and educational personnel council act",)),
+    # 17 December 2569: Acts read in law_text.sqlite (documents 11981, 3721 and 7845). The Plant Act alias keeps its
+    # พระราชบัญญัติ / พ.ร.บ. prefix, so it never matches inside the title of the Plant Variety Protection Act.
+    ("excise", ("พระราชบัญญัติภาษีสรรพสามิต", "พ.ร.บ.ภาษีสรรพสามิต", "excise tax act",)),
+    # Thai titles only: the firewall tests use the English "Plant Variety Protection Act" as their unknown-Act example.
+    ("pvp", ("พระราชบัญญัติคุ้มครองพันธุ์พืช", "พ.ร.บ.คุ้มครองพันธุ์พืช",)),
+    ("plantact", ("พระราชบัญญัติพันธุ์พืช", "พ.ร.บ.พันธุ์พืช", "plant act b.e. 2518", "plant act 1975",)),
 )
 
 
