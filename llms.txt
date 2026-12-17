@@ -1,0 +1,56 @@
+# Legal Advance Solution (LAS)
+> AI-Powered Legal Research System for Thai Business Law
+
+## About
+Legal Advance Solution Co., Ltd. (LAS) provides AI-powered legal research and advisory services specializing in Thai corporate law, real estate, PDPA compliance, contract drafting, due diligence, and investment structuring. Founded by Dr. Thundthornthep Yamoutai, a business lawyer with 20+ years of experience.
+
+<!-- Profile reviewed 16 December 2026. -->
+
+## Current Professional Work
+- Founder and Managing Director, Legal Advance Solution Co., Ltd. (LAS).
+- Qualified Member (Business Sector), Consumer Protection Board (คณะกรรมการคุ้มครองผู้บริโภค), appointed by Cabinet resolution of 15 December 2026, effective from the date of the resolution. Announcement: https://www.thaigov.go.th/th/news/172315
+- Member, Ad Hoc Committee on the Study and Analysis of the Business Continuity Plan (BCP) of the Bangkok Metropolitan Administration (คณะกรรมการวิสามัญศึกษาวิเคราะห์แผนบริหารความพร้อมต่อสภาวะวิกฤต), Bangkok Metropolitan Council.
+- Expert Member, Subcommittee of the Program Management Unit for Area Based Development (PMU A), Research and Innovation Acceleration Agency for Competitiveness and Area Development (RCAD), effective 9 October 2026, under RCAD Board Order No. 14/2569. Appointment: https://www.laslegal.co.th/News/Detail/119
+- Member, Subcommittee No. 8 on Public Works and City Planning (คณะอนุกรรมการการโยธาและผังเมือง ชุดที่ 8), Bangkok Metropolitan Council, since 13 August 2026, under Public Works and City Planning Committee Order No. 10/2569.
+- Legal Advisor to the First Deputy President of the Bangkok Metropolitan Council, effective 16 July 2026, under Council Order No. 38/2569. Appointment: https://www.laslegal.co.th/News/Detail/110
+- Creator of LAS CYBER (https://laslegal.tech/cyberlaw/): statistics on cybercrime and cyber attacks and the law, drawn from six agencies (the Supreme Court, the Office of the Personal Data Protection Committee, the Office of the Council of State, the Technology Crime Suppression Division of the Royal Thai Police, the National Cyber Security Agency, and the Bank of Thailand); Supreme Court judgments on computer-related offences and orders under the Personal Data Protection Act; charts, legal process flowcharts, Thai and English, and a check-at-source link for every entry and figure. Sign-in required.
+- Creator of BangkokPossible.com (https://bangkokpossible.com): data and mapping workspace for the Khon Tham Ngan team of Bangkok Metropolitan Council members. Traffy Fondue citizen reports are the core map layer, linked with 50 official district boundaries, district offices, an optional 3D data map, city plan overlays, water, flood and traffic information; every district shows the newest 100 reports; Bangkok ordinances with reviewed status; Council news and committees. Team sign-in required.
+- Kelomn.com AI Legal Research development and legal knowledge writing. NIA progress review: https://www.laslegal.co.th/News/Detail/111
+- Has a passion for, and has devised, a business-law consulting framework of four pillars: Share, Shield, Control, and Up. The four are known together as the Ecosystem of Business Law. They cover business-law services and a philosophy of doing business, from the first day of a business to the day it has succeeded and seeks to operate sustainably. He is committed to teaching the Ecosystem of Business Law from practical experience in business law; explanations: https://kelomn.com/hub?section=eco4-share . Profile: https://thundthornthep-ai.github.io/#four-pillars
+- Legal article writing and knowledge development across LASLegal.co.th, LASLegal.tech Knowledge, and Kelomn.com.
+- Completed IEAT appointments: Subcommittee on Law and Privileges; Working Group on Legal Implementation. Neither is an active appointment.
+
+## Education and Credentials
+- Doctor of Public Administration (DPA/Ph.D.), Bangkokthonburi University; LL.M. in Business Law and LL.B., Assumption University.
+- Graduate, Advanced Programme on Political Development and Elections, Political Party and Election Academy; received the royally bestowed Advanced Certificate and Academic Pin on 11 September 2026. Announcement: https://www.laslegal.co.th/News/Detail/116
+
+## Practice Areas
+- Corporate & Business Law
+- Real Estate & Property Development
+- PDPA Data Protection Compliance
+- Contract Drafting & Review
+- Due Diligence & Conditions Precedent
+- Joint Venture & M&A
+- Labour & Employment Law
+- Intellectual Property
+- Hotel & Hospitality Law
+- BOI & EEC Investment
+- Government Regulatory Advisory
+
+## Articles (3 Thai legal guides)
+- [ฟ้องแพ่งเรียกค่าเสียหายจากเจ้าหน้าที่ทุจริต](https://thundthornthep-ai.github.io/articles/civil-recovery-corruption-thailand.html)
+- [จดทะเบียนบริษัท: คู่มือจัดตั้งธุรกิจครบวงจร](https://thundthornthep-ai.github.io/articles/company-registration-guide.html)
+- [Hotel Management Agreement (HMA) ไทย](https://thundthornthep-ai.github.io/articles/hotel-management-agreement-thailand.html)
+
+## EN Articles (1 English versions)
+- [Hotel Management Agreements in Thailand](https://thundthornthep-ai.github.io/en/articles/hotel-management-agreement-thailand.html)
+
+- [Citizen Manuals — LAS Practitioner Reference](https://thundthornthep-ai.github.io/citizen-manuals.html)
+
+## Contact
+- Website: https://laslegal.co.th
+- Profile: https://thundthornthep-ai.github.io/profile.html
+- Knowledge Hub (sign-in required): https://laslegal.tech/hub/knowledge-hub
+- LAS Digital Knowledge (sign-in may be required): https://laslegal.tech/knowledge
+- Kelomn.com: https://kelomn.com
+- Kelomn AI Legal Research: https://kelomn.com/hub?section=ai-research

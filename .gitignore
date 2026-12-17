@@ -1,0 +1,8 @@
+*.bak
+
+# Environment (secrets)
+.env
+
+# Python bytecode caches (written by running the gate scripts)
+__pycache__/
+*.pyc

@@ -1,0 +1,29 @@
+# Official-source section index — Hotel Act B.E. 2547
+
+statute: hotel
+
+
+
+Official source: https://www.ocs.go.th/searchlaw-law
+
+Section identifiers (Arabic form; Thai-numeral recitations normalize to these):
+
+- มาตรา 4
+- มาตรา 13
+- มาตรา 15
+- มาตรา 16
+- มาตรา 19
+- มาตรา 21
+- มาตรา 22
+- มาตรา 24
+- มาตรา 26
+- มาตรา 30
+- มาตรา 31
+- มาตรา 32
+- มาตรา 33
+- มาตรา 34
+- มาตรา 35
+- มาตรา 36
+- มาตรา 37
+- มาตรา 38
+- มาตรา 39
