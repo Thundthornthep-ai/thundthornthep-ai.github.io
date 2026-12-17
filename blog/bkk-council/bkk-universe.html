@@ -277,10 +277,11 @@ body {
     <h2>ส.ก. Navigator</h2>
     <div class="login-sub">จักรวาล กทม. — เข้าสู่ระบบเพื่อดูเนื้อหา</div>
     <form id="loginForm" autocomplete="off">
-      <input type="text" class="login-field" id="loginUser" placeholder="Username" autocomplete="username" required>
-      <input type="password" class="login-field" id="loginPass" placeholder="Password" autocomplete="current-password" required>
+      <input type="text" class="login-field" id="loginUser" placeholder="Username" autocomplete="off" required>
+      <input type="password" class="login-field" id="loginPass" placeholder="Password" autocomplete="new-password" required>
       <button type="submit" class="login-btn">เข้าสู่ระบบ</button>
     </form>
+    <script>(function(){function c(){['loginUser','loginPass'].forEach(function(i){var e=document.getElementById(i);if(e)e.value='';});}c();window.addEventListener('pageshow',c);})();</script>
     <div class="login-error" id="loginError"></div>
     <div class="login-footer">งานวิชาการเพื่อนำเสนอ</div>
   </div>

@@ -1001,9 +1001,9 @@ body {
     <h2>ส.ก. Navigator</h2>
     <div class="login-sub">คู่มือเลือกตั้ง ส.ก. กทม. 2569 — เข้าสู่ระบบเพื่อดูเนื้อหา</div>
     <form id="loginForm" autocomplete="off">
-      <input type="text" class="login-field" id="loginUser" placeholder="Username" autocomplete="username" required>
+      <input type="text" class="login-field" id="loginUser" placeholder="Username" autocomplete="off" required>
       <div class="login-pw-wrap">
-        <input type="password" class="login-field" id="loginPass" placeholder="Password" autocomplete="current-password" required>
+        <input type="password" class="login-field" id="loginPass" placeholder="Password" autocomplete="new-password" required>
         <button type="button" class="login-pw-toggle" id="loginPwToggle" title="แสดง/ซ่อนรหัสผ่าน">👁️</button>
       </div>
       <label class="login-remember">
@@ -1011,6 +1011,7 @@ body {
       </label>
       <button type="submit" class="login-btn" id="loginBtn">เข้าสู่ระบบ</button>
     </form>
+    <script>(function(){function c(){['loginUser','loginPass'].forEach(function(i){var e=document.getElementById(i);if(e)e.value='';});}c();window.addEventListener('pageshow',c);})();</script>
     <div class="login-error" id="loginError"></div>
     <div class="login-download-row">
       <button type="button" class="login-dl-btn" id="loginDlMobile">📱 ติดตั้งบนมือถือ</button>
@@ -1034,7 +1035,7 @@ body {
     <h3 id="cpwTitle">🔑 เปลี่ยนรหัสผ่าน</h3>
     <div class="cpw-sub">รหัสใหม่จะถูกเก็บในเครื่องนี้เท่านั้น (localStorage) — ไม่ sync ข้ามอุปกรณ์ / ล้าง cache = คืนค่าเดิม</div>
     <form id="cpwForm" autocomplete="off">
-      <input type="password" id="cpwCurrent" placeholder="รหัสปัจจุบัน" autocomplete="current-password" required>
+      <input type="password" id="cpwCurrent" placeholder="รหัสปัจจุบัน" autocomplete="new-password" required>
       <input type="password" id="cpwNew" placeholder="รหัสใหม่ (อย่างน้อย 8 ตัวอักษร)" autocomplete="new-password" minlength="8" required>
       <input type="password" id="cpwConfirm" placeholder="ยืนยันรหัสใหม่" autocomplete="new-password" minlength="8" required>
       <div class="cpw-hint">⚠️ รหัสใหม่ต้องมีความยาวอย่างน้อย 8 ตัวอักษร</div>

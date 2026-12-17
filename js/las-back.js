@@ -1,21 +1,20 @@
 /* LAS article back bar — owner instruction, 2 ตุลาคม 2569: every article opened from the Learning Hub needs a
-   Back button that returns to the previous page, and to https://laslegal.tech/learning-hub/index.html.
+   Back button that returns to the previous page.
    Injected at runtime so the article's own text is unchanged; added to a page with one <script> line
-   (las-billing scripts/legal/add-back-button.py). */
+   (las-billing scripts/legal/add-back-button.py).
+   Owner instruction, 17 ธันวาคม 2569: the learning hub is not open to outside readers, so this site shows only the
+   Back button; with no previous page it goes to this site's home page, never to the hub. */
 (function () {
   'use strict';
-  var HUB = 'https://laslegal.tech/learning-hub/index.html';
+  var HOME = '/';
   var en = /^en\b/i.test(document.documentElement.lang || '') || location.pathname.indexOf('/en/') === 0;
   var labels = en
-    ? { back: '← Back', hub: 'LAS Learning Hub', nav: 'Back to the previous page or the learning hub' }
-    : { back: '← กลับหน้าก่อนหน้า', // ← กลับหน้าก่อนหน้า
-        hub: 'คลังการเรียนรู้ LAS', // คลังการเรียนรู้ LAS
-        nav: 'กลับหน้าก่อนหน้าหรือคลังการเรียนรู้' }; // กลับหน้าก่อนหน้าหรือคลังการเรียนรู้
+    ? { back: '← Back', nav: 'Back to the previous page' }
+    : { back: '← กลับหน้าก่อนหน้า', nav: 'กลับหน้าก่อนหน้า' };
   function goBack() {
-    // Came here from another page in this tab (a referrer and a history entry): go back to it. A tab the library
-    // opened (rel=noopener, so the referrer is set, but no history) or a typed address goes to the hub.
+    // Came here from another page in this tab (a referrer and a history entry): go back to it; otherwise go home.
     if (document.referrer && window.history.length > 1) { window.history.back(); return; }
-    window.location.href = HUB;
+    window.location.href = HOME;
   }
   function mount() {
     if (document.querySelector('.las-back-bar')) return;
@@ -36,11 +35,7 @@
     button.type = 'button';
     button.textContent = labels.back;
     button.addEventListener('click', goBack);
-    var hub = document.createElement('a');
-    hub.href = HUB;
-    hub.textContent = labels.hub;
     bar.appendChild(button);
-    bar.appendChild(hub);
     document.head.appendChild(style);
     document.body.insertBefore(bar, document.body.firstChild);
   }

@@ -57,7 +57,7 @@
     // Username
     '<div style="margin-bottom:12px;text-align:left;">',
     '<label style="color:#8ab4d8;font-size:11px;font-weight:600;letter-spacing:0.5px;display:block;margin-bottom:4px;">USERNAME</label>',
-    '<input id="las-auth-user" type="text" autocomplete="username" placeholder="Enter username" ',
+    '<input id="las-auth-user" type="text" autocomplete="off" placeholder="Enter username" ',
     'style="width:100%;padding:10px 14px;background:#162a3e;border:1px solid #1e3a5f;border-radius:8px;',
     'color:#e8eef3;font-size:14px;outline:none;box-sizing:border-box;" onfocus="this.style.borderColor=\'#C9A96E\'" onblur="this.style.borderColor=\'#1e3a5f\'">',
     '</div>',
@@ -65,7 +65,7 @@
     // Password
     '<div style="margin-bottom:20px;text-align:left;">',
     '<label style="color:#8ab4d8;font-size:11px;font-weight:600;letter-spacing:0.5px;display:block;margin-bottom:4px;">PASSWORD</label>',
-    '<input id="las-auth-pass" type="password" autocomplete="current-password" placeholder="Enter password" ',
+    '<input id="las-auth-pass" type="password" autocomplete="new-password" placeholder="Enter password" ',
     'style="width:100%;padding:10px 14px;background:#162a3e;border:1px solid #1e3a5f;border-radius:8px;',
     'color:#e8eef3;font-size:14px;outline:none;box-sizing:border-box;" onfocus="this.style.borderColor=\'#C9A96E\'" onblur="this.style.borderColor=\'#1e3a5f\'">',
     '</div>',
